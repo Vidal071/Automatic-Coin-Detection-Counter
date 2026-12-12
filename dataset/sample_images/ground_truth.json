@@ -1,0 +1,10 @@
+{
+  "tc001_one_coin.png": 1,
+  "tc002_five_coins.png": 5,
+  "tc003_no_coins.png": 0,
+  "tc004_noise.png": 1,
+  "tc005_uneven_lighting.png": 3,
+  "tc006_touching_coins.png": 2,
+  "tc010_non_circular.png": 1,
+  "demo_three_coins.png": 3
+}
